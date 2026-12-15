@@ -1,0 +1,26 @@
+{
+  "enabled": {
+    "description": "总开关：关闭时不注册任何工具",
+    "type": "bool",
+    "default": false
+  },
+  "allowed_senders": {
+    "description": "允许使用桌面操作的发送者 ID 列表（QQ 号字符串）。AstrBot 管理员（admins_id）始终放行，无需填在这里。安全默认为空 = 仅管理员可用。填入后重载插件生效",
+    "type": "list",
+    "default": []
+  },
+  "consent_mode": {
+    "description": "授权模式：confirm = 点击/打字/按键前必须先 desktop_announce 声明意图（推荐）；allow = 无人值守直接放行",
+    "type": "string",
+    "options": [
+      "confirm",
+      "allow"
+    ],
+    "default": "confirm"
+  },
+  "screenshot_long_edge": {
+    "description": "截图长边像素（下采样省 token，模型坐标由工具自动换算回真实分辨率）",
+    "type": "int",
+    "default": 2048
+  }
+}
