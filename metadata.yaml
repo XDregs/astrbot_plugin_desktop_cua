@@ -1,0 +1,7 @@
+name: astrbot_plugin_desktop_cua
+display_name: 桌面 Computer Use
+desc: 截图与模拟键鼠操作；默认关闭，仅 AstrBot 管理员可用，支持 confirm 二次确认与审计日志。
+version: v1.0.0
+author: Jade
+repo: https://github.com/XDregs/astrbot_plugin_desktop_cua
+astrbot_version: ">=4.0.0"
